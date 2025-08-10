@@ -1,0 +1,18 @@
+body{
+    front family: Arial, sans-serif;
+    background-color: lightyellow;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #1100fb;
+}
+
+p1 {
+    color: #0008f3;
+    font-size: 18px;
+}
